@@ -3,6 +3,42 @@
     <channel>
         <title>Agenda</title>
         <item>
+            <title>0.11.1</title>
+            <pubDate>Tue, 22 Dec 2026 11:26:13 -0800</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Agenda 0.11.1
+
+This release makes two Labs from 0.11.0 normal features, plans todos for a day on the Mac and iPhone alike, and adds links that open a todo.
+
+**Now for everyone** (no switch to turn on)
+- **Sensitive meetings:** mark a meeting so your agent's review keeps everything on your own board, with no summary page and nothing shared. A meeting you mark sensitive on your iPhone stays marked on your Mac.
+- **Custom style:** start from Classic or Alternate, then make it your own with CSS, or ask your agent to. It's in Settings → Appearance, and every change can be undone.
+- **Shared meetings** on the iPhone no longer need a Labs switch.
+
+**Links to todos**
+- `agenda://todo/12` in a note, an email or a web page opens todo 12 in Agenda. A link only shows the todo; it can't change anything.
+
+**Calendar** (Labs, off unless you turn it on)
+- A month calendar above the board, with a circle for each day's points. Plan a todo for a day with its date button (the same button sets its deadline), or drag it onto a day.
+- Planned days now sync with the iPhone, and the iPhone has its own Calendar switch (Meetings › Settings › Labs) with week, month and day views.
+
+**Start with Claude or Codex** (Labs)
+- Buttons on each todo open Claude or Codex in the right folder, with the first message written for you to check and send. **Suggest instructions** drafts that message with a local model (needs the free Ollama app).
+
+**Other changes**
+- Labs now has its own dialog: Settings → Labs.
+- The board refuses requests other websites try to make to it through your browser.
+- Settings → **Other devices** pairs an Android phone over your own Tailscale network. The Android app is an early test and isn't available yet.
+
+**From the community**
+- Thanks to the contributors who built Calendar, Start with Claude or Codex and Suggest instructions.
+]]></description>
+            <enclosure url="https://github.com/willschulz/agenda-releases/releases/download/v0.11.1/Agenda-0.11.1-arm64.dmg" length="58037914" type="application/octet-stream" sparkle:edSignature="cAtfjLVZzuI4X6heNuBuSU7/6aNUGJlzUXfecCtO+VD8fGmXQjhj3JgTtFY0brk4q4TRB6dA38S25PDbETcpAw=="/>
+        </item>
+        <item>
             <title>0.11.0</title>
             <pubDate>Mon, 21 Dec 2026 11:11:27 -0800</pubDate>
             <sparkle:version>25</sparkle:version>
@@ -53,53 +89,6 @@ This release adds optional sync with Agenda for iPhone and iPad, and puts all of
 This update fixes a problem where macOS could report Agenda as damaged after an update or reinstall. Nothing else changes from 0.10.6. (Agenda todo 2750)
 ]]></description>
             <enclosure url="https://github.com/willschulz/agenda-releases/releases/download/v0.10.7/Agenda-0.10.7-arm64.dmg" length="56843585" type="application/octet-stream" sparkle:edSignature="BPXfk26IdZ/kmRiN7eIq4ygBoDEwB8D8b3dmDhhrpjL3apN4oqaY3krbBnPdMA08lsAZPngwi7iuluJLV/0yCQ=="/>
-        </item>
-        <item>
-            <title>0.10.6</title>
-            <pubDate>Thu, 17 Dec 2026 13:37:17 -0500</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>0.10.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Agenda 0.10.6
-
-A big one: five weeks of work since 0.10.5.
-
-**Meetings (new)**
-- **Record a meeting on your Mac** with the Meetings button. Agenda transcribes it on your Mac, tells the speakers apart, and writes a short first summary, all on the device. Tag a meeting with one or more projects.
-- **Review it with your agent.** The "To review" list has a Copy prompt button. Your agent fixes names, turns action items into todos and lab notes on the right projects, and can make a shareable summary page for attendees. Corrections are remembered for later meetings.
-- **Already have a Zoom recording or transcript?** Drop the files on a project's header to file and summarize them.
-- **Delete raw recordings automatically (optional).** In Settings you can have raw audio and transcripts deleted for good a set number of days after review, keeping only the reviewed notes and todos. It is off unless you turn it on. Removed meetings wait 30 days in a trash first.
-- Recording on an iPhone, and recording one meeting on several devices, need the iPhone app, which is still in testing.
-
-**Agents**
-- **Agent tools (MCP).** Settings → Agent tools (MCP) gives you one line to paste into Terminal to connect Claude Code, or a configuration for other MCP clients. Agents can then read your board and track their work on it.
-- Agents' "running" marks clear by themselves after 12 quiet hours. Todos that were worked on and left unfinished are marked "touched" (a darker row with a small dot), so you can see what to pick up.
-- **Briefs:** an agent can pin a few lines with link buttons at the top of a todo, saying what to open and what to decide.
-
-**Board**
-- **Learn Agenda**, a hands-on tour on your own board, is offered on a new board and is always in Settings.
-- **Others section:** todos someone else is responsible for show in their own section of each project.
-- Command-F opens search. Header buttons tuck behind a "…" button.
-- Board order is one setting for every row: by recent activity, or in the order you arrange.
-- Agenda asks before a dragged todo moves to another project. You can add items below the last item in a list and above a parent's first child.
-- No more limit on in-progress effort.
-
-**Usage**
-- Claude usage limits connect with one click in Settings. The usage panel covers 30, 90 or 360 days, with stable colours for each project, and loads faster.
-
-**Fixes**
-- The completed-history window opens centred, with its list showing.
-- The dragged item stays under the cursor when the board is zoomed.
-- A closed status picker no longer catches clicks. Reloads and quits no longer hang.
-
-**From the community**
-- Thanks to pjesscarter, our first outside contributor: Back in Learn Agenda now really goes back, and there's an optional Alternate look (Settings → Appearance → Style) with neutral surfaces, one typeface, a blue accent and higher-contrast text.
-
-**For contributors**
-- Every new feature arrives as a switch you can turn on or off; see CONTRIBUTING. You can try features on a copy of your board and run your own build without touching your real one.
-]]></description>
-            <enclosure url="https://github.com/willschulz/agenda-releases/releases/download/v0.10.6/Agenda-0.10.6-arm64.dmg" length="51726683" type="application/octet-stream" sparkle:edSignature="pJLnmcg3UARJ2Gfo3f9aH0OFKv8pKD2ypZzZlQ+FTZdd/IWIKPNJ3jHplwTwRAJ+gQIdhuMVT8M8oj+ZxzMiBQ=="/>
         </item>
     </channel>
 </rss>
